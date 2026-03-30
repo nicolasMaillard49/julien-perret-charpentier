@@ -1,0 +1,25 @@
+{
+  "name": "julien-perret-charpentier",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/image": "^1.7.0",
+    "nuxt": "^3.13.0",
+    "vue": "^3.5.0",
+    "vue-router": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.9",
+    "@tailwindcss/typography": "^0.5.15",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0",
+    "@nuxtjs/tailwindcss": "^6.12.0"
+  }
+}
